@@ -1,8 +1,13 @@
+# pyrefly: ignore [missing-import]
 from fastapi import APIRouter       # A mini-app that groups related routes together (like all task routes)
+# pyrefly: ignore [missing-import]
 from fastapi import Depends          # Tells FastAPI to "inject" something (like DB session) into your function automatically
+# pyrefly: ignore [missing-import]
 from fastapi import HTTPException    # Lets you return HTTP errors (like 404 Not Found) to the client
+# pyrefly: ignore [missing-import]
 from fastapi import status           # Gives you named HTTP status codes (e.g., status.HTTP_201_CREATED instead of magic number 201)
 
+# pyrefly: ignore [missing-import]
 from sqlalchemy.orm import Session   # Type hint that says "this parameter is a database session"
 from ..database import get_db        # Your function that creates and safely closes database connections
 from ..model import Task             # Your SQLAlchemy model — represents the "tasks" table in the database

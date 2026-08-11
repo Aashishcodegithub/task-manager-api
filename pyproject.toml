@@ -1,7 +1,18 @@
 [project]
 name = "task-manager-api"
 version = "0.1.0"
-description = "Add your description here"
+description = "A production-grade RESTful API for task management with JWT authentication, built with FastAPI and SQLAlchemy"
 readme = "README.md"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "fastapi==0.115.0",
+    "uvicorn==0.32.0",
+    "sqlalchemy==2.0.35",
+    "python-jose[cryptography]==3.3.0",
+    "passlib[bcrypt]==1.7.4",
+    "python-multipart==0.0.12",
+    "pydantic==2.9.2",
+    "pydantic-settings>=2.0.0",
+    "python-dotenv>=1.0.0",
+    "pymysql",
+]
